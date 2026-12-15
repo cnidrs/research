@@ -1,0 +1,13 @@
+# Keep collection files out of ordinary staging. This is not access control.
+/inbox/*
+!/inbox/README.md
+/private/
+/queue/
+/snapshots/
+/.omo/
+/.env
+/.env.*
+*.pdf
+*.zip
+*.sqlite*
+*.db

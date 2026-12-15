@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 252" width="720" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Three papers, one group of people</title>
+  <desc id="desc">An early paper and its final version describe study A. A second analysis, study B, uses the same group. This is a fictional example.</desc>
+  <rect width="720" height="252" rx="14" fill="#102f38"/>
+  <g fill="none" stroke="#92bdc3" stroke-width="3">
+    <path d="M224 49 C275 49 254 85 306 85 M224 121 C275 121 254 85 306 85 M224 195 H306 M415 85 C480 85 451 126 528 126 M415 195 C480 195 451 126 528 126"/>
+  </g>
+  <g fill="#ffe4a6" stroke="#ffe4a6" stroke-linejoin="round">
+    <path id="page" d="M30 29H49L60 40V69H30Z"/>
+    <path d="M30 101H49L60 112V141H30Z M30 175H49L60 186V215H30Z"/>
+  </g>
+  <path stroke="#715320" stroke-width="2" d="M36 46H54 M36 53H54 M36 60H47 M36 118H54 M36 125H54 M36 132H47 M36 192H54 M36 199H54 M36 206H47"/>
+  <g fill="#f5faf9" font-family="system-ui, sans-serif" font-size="22">
+    <text x="77" y="57">Preprint</text>
+    <text x="77" y="129">Final paper</text>
+    <text x="77" y="203">Reanalysis</text>
+    <text x="321" y="93">Study A</text>
+    <text x="321" y="203">Study B</text>
+  </g>
+  <g fill="#8ce3cb">
+    <circle cx="571" cy="87" r="15"/><circle cx="615" cy="77" r="16"/><circle cx="659" cy="87" r="15"/>
+    <path d="M550 139V127a21 21 0 0 1 42 0v12Z M638 139V127a21 21 0 0 1 42 0v12Z"/>
+    <path d="M588 142V124a27 27 0 0 1 54 0v18Z" stroke="#102f38" stroke-width="5"/>
+    <text x="615" y="181" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="bold" font-size="26">One group</text>
+  </g>
+</svg>

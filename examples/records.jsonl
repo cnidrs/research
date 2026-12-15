@@ -1,0 +1,11 @@
+{"schema":1,"kind":"input","item":"demo:1","text":"Will a short handoff preserve corrections? Keep the exception when the rule changes."}
+{"schema":1,"kind":"question","id":"q1@v001","item":"demo:1","title":"Correct action after a rule change","aliases":["shift note","short handoff"],"outcome":"applies current correction","related":["q2@v001"]}
+{"schema":1,"kind":"question","id":"q2@v001","item":"demo:1","title":"Reading effort","aliases":["short handoff"],"outcome":"minutes spent reading","status":"unresolved"}
+{"schema":1,"kind":"run","id":"r1","subject":"q1@v001","query":"handoff AND correction","reports":["p1","p2","p3"],"synthetic":true}
+{"schema":1,"kind":"report","id":"p1","state":"preprint","work":"w1","study":"A","sample":"D","locator":"table 1"}
+{"schema":1,"kind":"report","id":"p2","state":"final","work":"w1","study":"A","sample":"D","locator":"table 2"}
+{"schema":1,"kind":"report","id":"p3","state":"secondary analysis","work":"w2","study":"B","sample":"D","locator":"appendix"}
+{"schema":1,"kind":"claim","id":"a1","subject":"q1@v001","depends":["p2"],"status":"supported","scope":"original matched examples only"}
+{"schema":1,"kind":"claim","id":"a2","subject":"q1@v001","depends":["a1"],"status":"partial","scope":"derived interpretation"}
+{"schema":1,"kind":"notice","id":"n1","affects":["p2"],"reason":"outcomes mislabeled in table 2"}
+{"schema":1,"kind":"current","subject":"q1@v001","run":"r1","notice":"n1","needs_review":["a1","a2"],"verdict":"unresolved","exception":"changed rule","next_query":"handoff AND (stale OR omission OR reversal)","next_action":"check corrected table before reopening","stop":"no live search"}
